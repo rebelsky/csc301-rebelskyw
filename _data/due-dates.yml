@@ -1,0 +1,18 @@
+- date: 2026-09-04
+  assigned:
+    - Assignment 1
+
+- date: 2026-09-11
+  due:
+    - Assignment 1  
+
+- date: 2026-12-16
+  due:
+    - Final Exam (2--5pm), Section 2
+
+- date: 2026-12-17
+  due:
+    - Final Exam (9am--noon), Section 1
+    
+- date: 2026-12-18
+    - Everything remaining due by 5pm!

@@ -1,0 +1,11 @@
+- title: Syllabus
+  path: /syllabus/
+- title: Schedule
+  path: /schedule/
+- title: Assignments
+  path: /assignments/
+- title: Labs
+  path: /labs/
+- title: Gradescope
+  url: |
+    https://www.gradescope.com/
